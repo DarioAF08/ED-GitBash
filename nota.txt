@@ -1,2 +1,2 @@
-Hola, soy Darío y esta es mi nota de prueva
+Hola, soy Darío y esta es mi nota de prueba
 Segunda línea de la nota.
